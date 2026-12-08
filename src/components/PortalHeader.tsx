@@ -30,7 +30,7 @@ export function PortalHeader({
           </button>
           <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
             <img
-              src="/assets/logo-toeic-1012.png"
+              src="./assets/logo-toeic-1012.png"
               alt="TOEIC 1012"
               referrerPolicy="no-referrer"
               className="h-10 sm:h-11 w-auto object-contain shrink-0"
